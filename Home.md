@@ -1,0 +1,1 @@
+Welcome to the Google_Pinyin_IME_extension wiki!
