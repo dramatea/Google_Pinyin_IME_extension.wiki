@@ -1,5 +1,9 @@
-[页面建设中……]  
+
+
 这是一个谷歌拼音输入法扩展，各种符号的合集。献给使用谷歌拼音输入法的我们，让输入符号更方便。  
-[说明文档](https://github.com/dramatea/Google_Pinyin_IME_extension/blob/master/README.md)  
+[本扩展的说明文档](https://github.com/dramatea/Google_Pinyin_IME_extension/blob/master/README.md)  
+[谷歌拼音输入法扩展API开发指南](http://www.google.com/intl/zh-CN/ime/pinyin/api.html)
 
 下载：  
+[输入法扩展-符号合集 v20130829](http://pan.baidu.com/share/link?shareid=97290247&uk=304925281)  
+[谷歌拼音输入法](http://www.google.com/intl/zh-CN/ime/pinyin/)
