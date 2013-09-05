@@ -1,3 +1,5 @@
+![Google_Pinyin_IME_extension](http://img3.douban.com/view/photo/large/public/p2121633925.jpg)
+
 这是一个谷歌拼音输入法扩展，各种符号的合集。献给使用谷歌拼音输入法的我们，让输入符号更方便。  
 [本扩展的说明文档](https://github.com/dramatea/Google_Pinyin_IME_extension/blob/master/README.md)  
 [谷歌拼音输入法扩展API开发指南](http://www.google.com/intl/zh-CN/ime/pinyin/api.html)
