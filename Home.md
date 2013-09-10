@@ -5,7 +5,8 @@
 [谷歌拼音输入法扩展API开发指南](http://www.google.com/intl/zh-CN/ime/pinyin/api.html)
 
 ###### 下载：
-[输入法扩展-符号全集 v20130910](http://pan.baidu.com/share/link?shareid=1842620894&uk=304925281)  
+[输入法扩展-符号全集 v20130910](http://pan.baidu.com/share/link?shareid=1886064523&uk=304925281)  
+[输入法扩展-数字序号 v20130910](http://pan.baidu.com/share/link?shareid=1890759285&uk=304925281)  
 [谷歌拼音输入法](http://www.google.com/intl/zh-CN/ime/pinyin/)  
 
 
